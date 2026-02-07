@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App - Nafal</title>
+    <link rel="stylesheet" href="css\style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <header>
+        <h1 class="text-4xl font-extrabold text-zinc-900 tracking-tight">What Will You Do?</h1>
+    </header>
+    <main>
+        <section>
+            <form>
+                <input class="border p-2 rounded" type="text" id="todo-input" placeholder="Masukkan Kegiatan">
+                <input class="border p-2 rounded" type="date" id="todo-date" placeholder="Masukkan Tanggal">
+            </form>
+            <button class="bg-zinc-800 text-white p-2 rounded hover:bg-zinc-900" onclick="addTodo()" type="button">Tambahkan Kegiatan</button>
+        </section>
+        <section class="flex pt-2 justify-between">
+            <button id="filter-btn" class="border rounded p-2 bg-green-800 text-white" onclick="toggleFilter()">Filter Kegiatan</button>
+            
+<button class="border rounded p-2 bg-gray-500 text-white" onclick="deleteAllTodos()">Hapus Semua</button>
+        </section>
+        <section class="pt-2">
+            <header>
+                <h1 class="text-2xl font-bold"> Kerjaan Lu:</h1>
+            </header>
+            <ul class="p-2 list-none" id="todo-list">
+                <li class="text-center"> Gaada Kerjaan Masih, Pengangguran Nih Boss!</li>
+            </ul>
+        </section>
+    </main>
+        <footer class="pt-8">
+            <p class="text-center text-black/80 font-thin"> ©Nafal Production App</p>
+        </footer>
+        <script src="js\script.js"></script>
+</body>
+</html>

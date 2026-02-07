@@ -1,0 +1,14 @@
+body {
+    justify-content: center;
+    min-height: 100vh;
+    align-content:center;
+    text-align: center;
+}
+button {
+    cursor: pointer;
+}
+ul {
+  border: 2px solid #ffffff;
+  border-radius: 8px; 
+  background-color: #b9b7b7;
+}
